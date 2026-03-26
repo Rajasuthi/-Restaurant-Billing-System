@@ -1,0 +1,22 @@
+[
+  {"id": 1, "name": "Idli (2 pcs)", "price": 20, "category": "Veg", "emoji": "🍚"},
+  {"id": 2, "name": "Masala Dosa", "price": 40, "category": "Veg", "emoji": "🫓"},
+  {"id": 3, "name": "Vada (2 pcs)", "price": 25, "category": "Veg", "emoji": "🍩"},
+  {"id": 4, "name": "Pongal", "price": 35, "category": "Veg", "emoji": "🥣"},
+  {"id": 5, "name": "Uthappam", "price": 45, "category": "Veg", "emoji": "🥞"},
+  {"id": 6, "name": "Sambar Rice", "price": 60, "category": "Veg", "emoji": "🍛"},
+  {"id": 7, "name": "Curd Rice", "price": 50, "category": "Veg", "emoji": "🍚"},
+  {"id": 8, "name": "Veg Biryani", "price": 120, "category": "Veg", "emoji": "🍲"},
+  {"id": 9, "name": "Paneer Butter Masala", "price": 140, "category": "Veg", "emoji": "🧆"},
+  {"id": 10, "name": "Chicken Biryani", "price": 150, "category": "Non-Veg", "emoji": "🍗"},
+  {"id": 11, "name": "Mutton Biryani", "price": 200, "category": "Non-Veg", "emoji": "🥩"},
+  {"id": 12, "name": "Chicken Curry", "price": 130, "category": "Non-Veg", "emoji": "🍛"},
+  {"id": 13, "name": "Fish Fry", "price": 160, "category": "Non-Veg", "emoji": "🐟"},
+  {"id": 14, "name": "Egg Masala", "price": 80, "category": "Non-Veg", "emoji": "🍳"},
+  {"id": 15, "name": "Prawn Curry", "price": 180, "category": "Non-Veg", "emoji": "🦐"},
+  {"id": 16, "name": "Filter Coffee", "price": 20, "category": "Drinks", "emoji": "☕"},
+  {"id": 17, "name": "Masala Tea", "price": 15, "category": "Drinks", "emoji": "🍵"},
+  {"id": 18, "name": "Fresh Lime Soda", "price": 30, "category": "Drinks", "emoji": "🍋"},
+  {"id": 19, "name": "Mango Lassi", "price": 45, "category": "Drinks", "emoji": "🥭"},
+  {"id": 20, "name": "Buttermilk", "price": 20, "category": "Drinks", "emoji": "🥛"}
+]
